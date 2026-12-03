@@ -6,7 +6,7 @@
 [[piece]]
 name = "ccage"
 repo = "farhanferoz/ccage"
-version = "a36f1637ce63d5a7dc338bb33ac17bb3948d5545"
+version = "4cce7b7d8e6fdc9aee8a52a7ab101047d50ee3fa"
 kind = "ccage"
 clone_dir = "ccage"
 install = ["./install.sh"]
